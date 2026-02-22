@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+chromadb
+sentence-transformers
+scikit-learn
+pandas
+requests
+streamlit
+python-dotenv
+pydantic
+langchain
+# Optional/local LLM (install only if you run Ollama locally)
+# ollama
